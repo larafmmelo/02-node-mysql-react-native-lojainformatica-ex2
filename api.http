@@ -1,0 +1,116 @@
+### =========================
+### CLIENTES
+### =========================
+
+### Listar clientes
+GET http://localhost:3000/clientes
+
+
+### Cadastrar cliente
+POST http://localhost:3000/clientes
+Content-Type: application/json
+
+{
+    "nome": "Lara",
+    "email": "lara@email.com",
+    "data_cadastro": "2026-08-24"
+}
+
+
+### Buscar cliente por ID
+GET http://localhost:3000/clientes/1
+
+
+### Atualizar cliente
+PUT http://localhost:3000/clientes/1
+Content-Type: application/json
+
+{
+    "nome": "Lara Atualizada",
+    "email": "lara.novo@email.com",
+    "data_cadastro": "2026-08-24"
+}
+
+
+### Deletar cliente
+DELETE http://localhost:3000/clientes/1
+
+
+
+### =========================
+### PRODUTOS
+### =========================
+
+### Listar produtos
+GET http://localhost:3000/produtos/1
+
+
+### Cadastrar produto
+POST http://localhost:3000/produtos/1
+Content-Type: application/json
+
+{
+    "nome": "Notebook Dell",
+    "preco": 3500.00,
+    "estoque": 10
+}
+
+
+### Buscar produto por ID
+GET http://localhost:3000/produtos/1
+
+
+### Atualizar produto
+PUT http://localhost:3000/produtos/1
+Content-Type: application/json
+
+{
+    "nome": "Notebook Dell Atualizado",
+    "preco": 3700.00,
+    "estoque": 8
+}
+
+
+### Deletar produto
+DELETE http://localhost:3000/produtos/1
+
+
+
+### =========================
+### PEDIDOS
+### =========================
+
+### Listar pedidos
+GET http://localhost:3000/pedidos
+
+
+### Cadastrar pedido
+POST http://localhost:3000/pedidos
+Content-Type: application/json
+
+{
+    "id_cliente": 1,
+    "id_produto": 1,
+    "data_pedido": "2026-08-24",
+    "quantidade": 2
+}
+
+
+### Buscar pedido por ID
+GET http://localhost:3000/pedidos/1
+
+
+### Atualizar pedido
+PUT http://localhost:3000/pedidos/1
+Content-Type: application/json
+
+{
+    "id_cliente": 1,
+    "id_produto": 1,
+    "data_pedido": "2026-08-24",
+    "quantidade": 3
+}
+
+
+### Deletar pedido
+DELETE http://localhost:3000/pedidos/1

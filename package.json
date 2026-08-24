@@ -1,0 +1,26 @@
+{
+  "name": "02-node-mysql-react-native-lojainformatica-ex2",
+  "version": "1.0.0",
+  "description": "Servidor Node.js para gerenciamento de uma loja de equipamentos de informática,com banco de dados MySQL e rotas CRUD para as tabelas de clientes,pedidos e produtos.",
+  "type": "module",
+  "main": "bd.js",
+  "scripts": {
+    "dev": "node --watch server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/larafmmelo/02-node-mysql-react-native-lojainformatica-ex2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/larafmmelo/02-node-mysql-react-native-lojainformatica-ex2/issues"
+  },
+  "homepage": "https://github.com/larafmmelo/02-node-mysql-react-native-lojainformatica-ex2#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mysql2": "^3.24.2"
+  }
+}
